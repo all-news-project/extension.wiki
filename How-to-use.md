@@ -8,4 +8,5 @@ When you are in news website (that are in this list) and you want to check if th
 
 3. If you are using valid website but there was not found other classified articles you will get the message: `Didn't find similar articles`.
 
-4. If there exists classified news articles at the server you will see the suggestions of other article, for example: <br><br> ![Alt text](images/extension_screenshot.png)
+4. If there exists classified news articles at the server you will see the suggestions of other article, for example: <br><br> 
+![extension_screenshot](https://github.com/all-news-project/extension/assets/68167734/643e9468-cdf0-4541-9eb4-b22b85b60bc6)
